@@ -1,14 +1,23 @@
 # InfinityTools Steam Plugin
 
-Store-page plugin for InfinityTools. Intended for use with the InfinityTools launcher releases.
+Adds two buttons to Steam store app pages next to "Punto de encuentro":
 
-## Release assets
+- **Reiniciar Steam**
+- **Añadir con InfinityTools**
 
-- `plugin.zip` — frontend (`public/infinitytools.js`)
-- `winmm.dll` — 32-bit loader; the store script is compiled inside it, so no extra JS file is needed
+## Features
+
+- Buttons appear on `/app/<id>` pages while the InfinityTools app is running.
+- **Añadir con InfinityTools** opens the **"Seleccionar Fuente de Descarga"** modal with a checking state and the available sources.
+- **Reiniciar Steam** closes and reopens Steam, leaving the store ready to use the plugin again.
+- Selecting a source opens InfinityTools on **Herramientas** with that game selected.
+- Works with or without Millennium.
 
 ## Install
 
-Copy `winmm.dll` into your Steam folder and restart Steam. The loader injects the **"Añadir vía InfinityTools"** button into store pages (`/app/<id>`). Clicking it opens `infinitytools://install/<appid>`, and the launcher opens Herramientas with that game.
+Installed by the launcher from this release. The installer creates a `.cef-enable-remote-debugging` junction next to `steam.exe`, so Steam enables its debugging port automatically.
 
-The source list is empty until a manifest API is configured; no automatic download yet.
+## Assets
+
+- `plugin.zip` — store-page frontend
+- `winmm.dll` — 32-bit loader with the script built in
