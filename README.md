@@ -10,7 +10,7 @@ Adds two buttons to Steam store app pages next to "Punto de encuentro":
 - Buttons appear on `/app/<id>` pages while the InfinityTools app is running.
 - **Añadir con InfinityTools** opens the **"Seleccionar Fuente de Descarga"** modal with a checking state and the available sources.
 - **Reiniciar Steam** closes and reopens Steam, leaving the store ready to use the plugin again.
-- Selecting a source opens InfinityTools on **Herramientas** with that game selected.
+- Selecting an available source downloads and installs it straight from the modal (with progress). With FastFetch on in the app, the download starts automatically from the first usable source; Hubcap/Sadie uses your own key, including as guest.
 - Works with or without Millennium.
 
 ## Install
